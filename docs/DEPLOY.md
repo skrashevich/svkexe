@@ -222,6 +222,6 @@ Compose monitoring is optional: set `GRAFANA_ADMIN_PASSWORD` and run
 source `http://prometheus:9090` and create/import dashboards yourself; no Grafana
 dashboards are provisioned by this repository.
 
-See [README configuration](../README.md#configuration), [API](API.md),
+See [README configuration](https://github.com/skrashevich/svkexe/blob/main/README.md#configuration), [API](API.md),
 [SSH](SSH.md), [named VM access](ACCESS.md), and [agent migration](PICOCLAW.md).
 `PLAN.md` and dated deployment reports are historical records, not install guides.

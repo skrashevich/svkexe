@@ -435,7 +435,7 @@ These routes require VM ownership:
 | `DELETE /api/admin/aliases/{hostname}` | Admin release of a claimed hostname |
 
 A saved alias whose DNS is wrong is not routed; a successful create response
-alone does not prove verification. See [workload routing](../README.md#workload-routing).
+alone does not prove verification. See [workload routing](https://github.com/skrashevich/svkexe/blob/main/README.md#workload-routing).
 
 ### Versions and updates (admin only)
 

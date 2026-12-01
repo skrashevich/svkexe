@@ -131,6 +131,11 @@ accepted, nor described by an error.
 | `llm rm <provider>` | delete that provider's connection |
 | `llm models [--json]` | list the models you can put a VM on |
 | `llm default <model\|auto>` | choose the model your VMs open on |
+| `integration [list\|providers\|add\|rm]` | Connect external services for your VMs |
+| `integration list [--json]` | list configured connections without secrets |
+| `integration providers [--json]` | list supported providers and their input fields |
+| `integration add <provider>` | save or replace a connection; hidden prompts or JSON stdin |
+| `integration rm <provider>` | stop publishing this connection to your VMs |
 | `ssh-key [list\|add\|remove] [arguments]` | Manage the SSH keys that reach this account |
 | `ssh-key list [--json]` | list your keys by name and fingerprint |
 | `ssh-key add <name> <public-key>` | register an OpenSSH public key |

@@ -34,6 +34,7 @@ JSON field names are case-sensitive. Container objects currently serialize Go
 field names (`ID`, `Name`, `OwnerID`, `Status`, `Nesting`, `NestingApplied`,
 `NestingAllowed`, `SharedAccess`, etc.). Request bodies use snake_case. Examples
 below show selected response fields, not an exhaustive schema.
+
 ---
 
 ## Endpoints
